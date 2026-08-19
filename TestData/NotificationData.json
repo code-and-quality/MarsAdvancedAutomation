@@ -1,0 +1,12 @@
+﻿{
+  "CreateRequest": {
+    "title": "Test Skill",
+    "message": "I am "
+  },
+  "Notification": {
+    "NotificationHeading": "Service Request"
+  },
+  "emptyNotificationMessage": {
+    "EmptyNotificationMessageText": "You have no notifications"
+  }
+}

@@ -55,5 +55,10 @@ namespace MarsAdvancedAutomation.Helpers
                 .Equals("complete", StringComparison.OrdinalIgnoreCase)
             );
         }
+
+        public void Wait(int milliseconds)
+        {
+            System.Threading.Thread.Sleep(milliseconds);
+        }
     }
 }

@@ -39,5 +39,16 @@ namespace MarsAdvancedAutomation.Assertions
             // Optional: confirm still on login page
             Assert.That(driver.Url, Does.Contain("5003"));
         }
+        public static void VerifySkillSwapAccount(IWebDriver driver)
+        {
+            WebDriverWait wait = new WebDriverWait(driver, TimeSpan.FromSeconds(10));
+            wait.Until(d =>
+                d.FindElements(By.XPath("//a[contains(.,'Sign') or contains(.,'Logout')]")).Count > 0
+            );
+            Assert.That(
+                driver.FindElements(By.XPath("//a[contains(.,'Sign') or contains(.,'Logout')]")).Count,
+                Is.GreaterThan(0)
+            );
+        }
     }
 }

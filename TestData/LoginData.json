@@ -1,8 +1,7 @@
-
 {
   "Valid": {
-    "Email": "susmitha.pinki@gmail.com",
-    "Password": "123123#"
+    "Email": "lija2512@gmail.com",
+    "Password": "123456"
   },
 
   "Invalid": {
@@ -10,4 +9,8 @@
     "Password": "678567#"
   },
 
+  "SkillSwapRequestAccount": {
+    "Email": "johnlija1234@gmail.com",
+    "Password": "123456"
+  }
 }

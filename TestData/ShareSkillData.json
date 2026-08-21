@@ -1,0 +1,145 @@
+{
+
+  "CreateSkills": [
+    {
+      "title": "Test Skill",
+      "description": "This is a test skill description.",
+      "category": "Software Development",
+      "subcategory": "Programming",
+      "tags": [ "C#", ".NET", "Programming" ],
+      "serviceType": "Hourly",
+      "locationType": "Online",
+      "skillTrade": "Skill Exchange",
+      "skillExchangeTag": [ "JavaScript", "Python" ],
+      "active": "Active",
+      "editedsubcategory": "Front End Development"
+    },
+    {
+      "title": "Test Skill1",
+      "description": "This is a test skill description.",
+      "category": "Software Development",
+      "subcategory": "Programming",
+      "tags": [ "C#", ".NET", "Programming" ],
+      "serviceType": "Hourly",
+      "locationType": "Online",
+      "skillTrade": "Skill Exchange",
+      "skillExchangeTag": [ "JavaScript", "Python" ],
+      "active": "Active",
+      "editedsubcategory": "Front End Development"
+    },
+    {
+      "title": "Test Skill2",
+      "description": "This is a test skill description.",
+      "category": "Software Development",
+      "subcategory": "Programming",
+      "tags": [ "C#", ".NET", "Programming" ],
+      "serviceType": "Hourly",
+      "locationType": "Online",
+      "skillTrade": "Skill Exchange",
+      "skillExchangeTag": [ "JavaScript", "Python" ],
+      "active": "Active",
+      "editedsubcategory": "Front End Development"
+    },
+    {
+      "title": "Test Skill3",
+      "description": "This is a test skill description.",
+      "category": "Software Development",
+      "subcategory": "Programming",
+      "tags": [ "C#", ".NET", "Programming" ],
+      "serviceType": "Hourly",
+      "locationType": "Online",
+      "skillTrade": "Skill Exchange",
+      "skillExchangeTag": [ "JavaScript", "Python" ],
+      "active": "Active",
+      "editedsubcategory": "Front End Development"
+    },
+    {
+      "title": "Test Skill4",
+      "description": "This is a test skill description.",
+      "category": "Software Development",
+      "subcategory": "Programming",
+      "tags": [ "C#", ".NET", "Programming" ],
+      "serviceType": "Hourly",
+      "locationType": "Online",
+      "skillTrade": "Skill Exchange",
+      "skillExchangeTag": [ "JavaScript", "Python" ],
+      "active": "Active",
+      "editedsubcategory": "Front End Development"
+    },
+    {
+      "title": "Test Skill5",
+      "description": "This is a test skill description.",
+      "category": "Software Development",
+      "subcategory": "Programming",
+      "tags": [ "C#", ".NET", "Programming" ],
+      "serviceType": "Hourly",
+      "locationType": "Online",
+      "skillTrade": "Skill Exchange",
+      "skillExchangeTag": [ "JavaScript", "Python" ],
+      "active": "Active",
+      "editedsubcategory": "Front End Development"
+    },
+    {
+      "title": "Test Skill6",
+      "description": "This is a test skill description.",
+      "category": "Software Development",
+      "subcategory": "Programming",
+      "tags": [ "C#", ".NET", "Programming" ],
+      "serviceType": "Hourly",
+      "locationType": "Online",
+      "skillTrade": "Skill Exchange",
+      "skillExchangeTag": [ "JavaScript", "Python" ],
+      "active": "Active",
+      "editedsubcategory": "Front End Development"
+    },
+    {
+      "title": "Test Skill7",
+      "description": "This is a test skill description.",
+      "category": "Software Development",
+      "subcategory": "Programming",
+      "tags": [ "C#", ".NET", "Programming" ],
+      "serviceType": "Hourly",
+      "locationType": "Online",
+      "skillTrade": "Skill Exchange",
+      "skillExchangeTag": [ "JavaScript", "Python" ],
+      "active": "Active",
+      "editedsubcategory": "Front End Development"
+    },
+    {
+      "title": "Test Skill8",
+      "description": "This is a test skill description.",
+      "category": "Software Development",
+      "subcategory": "Programming",
+      "tags": [ "C#", ".NET", "Programming" ],
+      "serviceType": "Hourly",
+      "locationType": "Online",
+      "skillTrade": "Skill Exchange",
+      "skillExchangeTag": [ "JavaScript", "Python" ],
+      "active": "Active",
+      "editedsubcategory": "Front End Development"
+    },
+    {
+      "title": "Test Skill9",
+      "description": "This is a test skill description.",
+      "category": "Software Development",
+      "subcategory": "Programming",
+      "tags": [ "C#", ".NET", "Programming" ],
+      "serviceType": "Hourly",
+      "locationType": "Online",
+      "skillTrade": "Skill Exchange",
+      "skillExchangeTag": [ "JavaScript", "Python" ],
+      "active": "Active",
+      "editedsubcategory": "Front End Development"
+    }
+  ],
+  "EditSkill": {
+    "editedcategory": "Software Development",
+    "editedsubcategory": "Back End Development"
+  },
+  "SearchSkill": {
+    "title": "Test Skill"
+  },
+  "DeleteSkill": {
+    "message": "You do not have any service listings!"
+  }
+}

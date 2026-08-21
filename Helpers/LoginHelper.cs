@@ -31,5 +31,12 @@ namespace MarsAdvancedAutomation.Helpers
 
             loginPage.Login(data.Invalid.Email, data.Invalid.Password);
         }
+
+        public void LoginAsUserToRequestSkill()
+        {
+            var data = JsonReader.ReadJson<LoginTestData>(
+                @"TestData/LoginData.json");
+            loginPage.Login(data.SkillSwapRequestAccount.Email, data.SkillSwapRequestAccount.Password);
+        }
     }
 }
